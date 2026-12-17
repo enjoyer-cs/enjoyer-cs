@@ -57,13 +57,9 @@
 
 ### Gallery
 
-<img src="./assets/gallery/cat.webp" width="240" height="240" alt="White paper cat wearing headphones" />
-<img src="./assets/gallery/catpc.webp" width="240" height="240" alt="Cat watching a glowing monitor" />
-<img src="./assets/gallery/cold.webp" width="240" height="240" alt="Anime character in the snow" />
+<img src="./assets/gallery/row-1.webp" width="660" height="220" alt="" />
 <br />
-<img src="./assets/gallery/train.webp" width="240" height="240" alt="Night train in the snow" />
-<img src="./assets/gallery/paint.webp" width="240" height="240" alt="Blue painting of a figure in the wind" />
-<img src="./assets/gallery/rain.webp" width="240" height="240" alt="Monochrome figure with an umbrella in the rain" />
+<img src="./assets/gallery/row-2.webp" width="660" height="220" alt="" />
 
 ---
 
